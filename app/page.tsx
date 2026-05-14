@@ -16,7 +16,6 @@ const WELCOME_LINES = [
   "              R  G O W D A",
   "",
   "  Welcome to my interactive portfolio terminal.",
-  "  Developer · Builder · Problem Solver",
   "",
   "  ──────────────────────────────────────────────────────────",
 ];

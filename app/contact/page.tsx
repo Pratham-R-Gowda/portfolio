@@ -3,10 +3,11 @@ import { useState } from "react";
 import PageLayout from "@/components/PageLayout";
 
 const socials = [
-  { label: "github", handle: "@Pratham-R-Gowda", url: "https://github.com/Pratham-R-Gowda", icon: "⌥" },
-  { label: "linkedin", handle: "pratham-r-gowda", url: "#", icon: "⊞" },
-  { label: "email", handle: "pratham@example.com", url: "mailto:pratham@example.com", icon: "✉" },
-  { label: "twitter", handle: "@prathamgowda", url: "#", icon: "◈" },
+  { label: "Github", handle: "@Pratham-R-Gowda", url: "https://github.com/Pratham-R-Gowda", icon: "⌥" },
+  { label: "Linkedin", handle: "pratham-r-gowda", url: "#", icon: "⊞" },
+  { label: "Email", handle: "prathamrgowda15@gmail.com", url: "mailto:prathamrgowda15@gmail.com", icon: "✉" },
+  { label: "Twitter", handle: "@prathamgowda", url: "#", icon: "◈" },
+  { label: "Instagram", handle: "", url: "", icon: "◈"}
 ];
 
 export default function Contact() {
@@ -63,7 +64,7 @@ export default function Contact() {
             <form onSubmit={handleSubmit} className="space-y-3">
               {[
                 { key: "name", label: "name", type: "text", placeholder: "Your name" },
-                { key: "email", label: "email", type: "email", placeholder: "your@email.com" },
+                { key: "email", label: "email", type: "email", placeholder: "example@email.com" },
               ].map((field) => (
                 <div key={field.key} className="flex items-center gap-2">
                   <span className="glow-soft text-xs w-16 shrink-0">{field.label}:</span>

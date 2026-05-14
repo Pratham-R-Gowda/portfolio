@@ -2,44 +2,35 @@ import PageLayout from "@/components/PageLayout";
 
 const certificates = [
   {
-    title: "AWS Certified Developer – Associate",
-    issuer: "Amazon Web Services",
-    date: "2024",
+    title: "Automate boring stuff with python",
+    issuer: "Udemy",
+    date: "June 2024",
     id: "CERT-AWS-001",
-    skills: ["Cloud", "AWS", "DevOps"],
-    verify: "#",
+    skills: ["Python"],
+    verify: "https://drive.google.com/file/d/1gz0dGwxIsvL8DhCJ4ch3Qa1g-erR7jq3/view?usp=drive_link"
   },
   {
-    title: "Full Stack Web Development",
-    issuer: "freeCodeCamp",
-    date: "2023",
+    title: "Web Developer Bootcamp with Flask and Python in 2024",
+    issuer: "Udemy",
+    date: "March 2025",
     id: "CERT-FCC-002",
-    skills: ["HTML", "CSS", "JavaScript", "React", "Node.js"],
-    verify: "#",
+    skills: ["HTML", "CSS", "Python", "Flask", "MongoDB"],
+    verify: "https://drive.google.com/file/d/1gzEUJFt2GvQk5jRmKjvehNhGA8X71qLT/view?usp=drive_link"
   },
   {
-    title: "Machine Learning Specialization",
+    title: "Databases with Python: MySQL, SQLite and MongoDB with Python",
     issuer: "Coursera / Stanford",
-    date: "2023",
+    date: "Feb 2025",
     id: "CERT-ML-003",
-    skills: ["Python", "ML", "TensorFlow", "Data Science"],
-    verify: "#",
+    skills: ["Python", "MySQL", "SQLite", "MongoDB"],
+    verify: "https://drive.google.com/file/d/1gzryJhM5LiutbFwDrXaSah-igO2BctPo/view?usp=drive_link"
   },
   {
-    title: "Google Data Analytics",
-    issuer: "Google / Coursera",
-    date: "2023",
-    id: "CERT-GDA-004",
-    skills: ["SQL", "R", "Tableau", "Data Analysis"],
-    verify: "#",
-  },
-  {
-    title: "Docker & Kubernetes Fundamentals",
-    issuer: "Linux Foundation",
-    date: "2024",
-    id: "CERT-DK-005",
-    skills: ["Docker", "Kubernetes", "DevOps", "Containers"],
-    verify: "#",
+    title: "Introduction to Cyber Security",
+    issuer: "SimpliLearn",
+    date: "November 2024",
+    id: "7541852",
+    verify: "https://drive.google.com/file/d/14ocQKTTClHQTu7iiQGDOndT6C2aPGXN_/view?usp=drive_link"
   },
 ];
 

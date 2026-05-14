@@ -1,10 +1,10 @@
 import PageLayout from "@/components/PageLayout";
 
 const skills = [
-  { category: "Languages", items: ["Python", "JavaScript", "TypeScript", "C++", "SQL"] },
-  { category: "Frameworks", items: ["React", "Next.js", "Node.js", "Express"] },
-  { category: "Tools", items: ["Git", "Docker", "VS Code", "Linux", "Figma"] },
-  { category: "Databases", items: ["PostgreSQL", "MongoDB", "MySQL"] },
+  { category: "Languages", items: ["Python","Basics of Java","SQL"] },
+  { category: "Frameworks and Libraries", items: ["Scikit-Learn", "Flask", "Matplotlib", "Numpy", "Seaborn", "Pandas"] },
+  { category: "Tools", items: ["Git", "Docker", "VS Code", "Claude Code CLI", "Microsoft Power BI"] },
+  { category: "Databases", items: ["MySQL","OracleSQL", "MongoDB"] },
 ];
 
 export default function About() {
@@ -18,11 +18,11 @@ export default function About() {
           <p className="text-gray-300">
             Hey there! I&apos;m <span className="glow-soft font-bold">Pratham R Gowda</span>, a passionate
             developer who loves building things that live on the internet. I enjoy turning complex
-            problems into simple, beautiful, and intuitive solutions.
+            problems into simple, beautiful, and intuitive data driven solutions.
           </p>
           <p className="text-gray-300 mt-2">
-            When I&apos;m not coding, you&apos;ll find me exploring new technologies, contributing to
-            open source, or leveling up my problem-solving skills.
+            When I&apos;m not coding, you&apos;ll find me exploring new technologies,
+            leveling up my problem-solving skills.
           </p>
         </section>
 
