@@ -5,7 +5,7 @@ const certificates = [
     title: "Automate boring stuff with python",
     issuer: "Udemy",
     date: "June 2024",
-    id: "CERT-AWS-001",
+    id: "UC-34672fea-dd74-4587-bbe0-e4ef78c3713b",
     skills: ["Python"],
     verify: "https://drive.google.com/file/d/1gz0dGwxIsvL8DhCJ4ch3Qa1g-erR7jq3/view?usp=drive_link"
   },
@@ -13,7 +13,7 @@ const certificates = [
     title: "Web Developer Bootcamp with Flask and Python in 2024",
     issuer: "Udemy",
     date: "March 2025",
-    id: "CERT-FCC-002",
+    id: "UC-d32843d5-7605-4b2b-aa2e-5aa87cf564a9",
     skills: ["HTML", "CSS", "Python", "Flask", "MongoDB"],
     verify: "https://drive.google.com/file/d/1gzEUJFt2GvQk5jRmKjvehNhGA8X71qLT/view?usp=drive_link"
   },
@@ -21,7 +21,7 @@ const certificates = [
     title: "Databases with Python: MySQL, SQLite and MongoDB with Python",
     issuer: "Coursera / Stanford",
     date: "Feb 2025",
-    id: "CERT-ML-003",
+    id: "UC-012ba7c1-8c0d-4728-889a-0903583cbffc",
     skills: ["Python", "MySQL", "SQLite", "MongoDB"],
     verify: "https://drive.google.com/file/d/1gzryJhM5LiutbFwDrXaSah-igO2BctPo/view?usp=drive_link"
   },
@@ -60,7 +60,7 @@ export default function Certificates() {
             </div>
 
             <div className="flex flex-wrap gap-2 mb-3">
-              {cert.skills.map((s) => (
+              {(cert.skills ?? []).map((s) => (
                 <span
                   key={s}
                   className="text-xs px-2 py-0.5 rounded"
